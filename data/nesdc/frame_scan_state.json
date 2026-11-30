@@ -1,5 +1,5 @@
 {
- "last_reg_no": 17383,
+ "last_reg_no": 17386,
  "since": "2026-09-01",
  "polls": {
   "17354": {
@@ -2943,6 +2943,47 @@
    "published_at": "2026-11-29 14:00",
    "sample_size": 1003,
    "response_rate_pct": 2.9
+  },
+  "17386": {
+   "ntt": 19649,
+   "reg_no": 17386,
+   "pollster": "(주)비전코리아",
+   "sponsor": "올리서치",
+   "mode": "무선 ARS",
+   "frame": "무선전화번호 RDD",
+   "title": "전국 정기(정례)조사 정당지지도 대통령선거",
+   "registered": "2026-11-30",
+   "area": "전국",
+   "status": "no_target_question",
+   "fieldwork_start": "2026-11-29",
+   "fieldwork_end": "2026-11-30",
+   "published_at": "2026-11-30 16:00",
+   "sample_size": 1021,
+   "response_rate_pct": 4.4
+  },
+  "17385": {
+   "ntt": 19648,
+   "reg_no": 17385,
+   "pollster": "(주)여론조사꽃",
+   "sponsor": "(주)여론조사꽃",
+   "mode": "무선 ARS",
+   "frame": "무선전화번호 RDD",
+   "title": "전국 정기(정례)조사 정당지지도",
+   "registered": "2026-11-28",
+   "area": "전국",
+   "status": "excluded_pollster"
+  },
+  "17384": {
+   "ntt": 19647,
+   "reg_no": 17384,
+   "pollster": "(주)여론조사꽃",
+   "sponsor": "(주)여론조사꽃",
+   "mode": "무선전화면접",
+   "frame": "무선전화번호 휴대전화 가상번호",
+   "title": "전국 정기(정례)조사 정당지지도",
+   "registered": "2026-11-28",
+   "area": "전국",
+   "status": "excluded_pollster"
   }
  }
 }
