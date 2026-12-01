@@ -2,6 +2,34 @@
  "note": "검토 전 후보 목록이다. 계산 입력이 아니며 data/frame_polls_multi.json 등록은 원문 확인 후 수동으로 한다.",
  "candidates": [
   {
+   "reg_no": 17388,
+   "pollster": "(주)리서치뷰",
+   "sponsor": "리서치뷰",
+   "mode": "무선 ARS",
+   "fieldwork_start": "2026-11-28",
+   "fieldwork_end": "2026-11-30",
+   "published_at": "2026-12-01 07:00",
+   "registered": "2026-12-01",
+   "sample_size": 1000,
+   "response_rate_pct": 2.1,
+   "status": "awaiting_results",
+   "question": "06. 2028년 4월 제23대 총선과 관련한 다음 두 가지 견해 중 어떤 견해에 더 공감하십니까?",
+   "options": [
+    "정부ㆍ여당에 힘을 실어줘야 한다",
+    "정부ㆍ여당을 심판해야 한다",
+    "모름/기타"
+   ],
+   "option_roles": [
+    "support",
+    "check",
+    "other"
+   ],
+   "result_file": null,
+   "table": null,
+   "nesdc_url": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=19651&menuNo=200467",
+   "registered_in": null
+  },
+  {
    "reg_no": 17369,
    "pollster": "한국갤럽조사연구소",
    "sponsor": "한국갤럽 자체 조사",

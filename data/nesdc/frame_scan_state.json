@@ -1,5 +1,5 @@
 {
- "last_reg_no": 17386,
+ "last_reg_no": 17389,
  "since": "2026-09-01",
  "polls": {
   "17354": {
@@ -2984,6 +2984,68 @@
    "registered": "2026-11-28",
    "area": "전국",
    "status": "excluded_pollster"
+  },
+  "17389": {
+   "ntt": 19652,
+   "reg_no": 17389,
+   "pollster": "조원씨앤아이",
+   "sponsor": "스트레이트뉴스",
+   "mode": "무선 ARS",
+   "frame": "무선전화번호 RDD",
+   "title": "전국 정기(정례)조사 정당지지도 대통령선거",
+   "registered": "2026-12-01",
+   "area": "전국",
+   "status": "no_target_question",
+   "fieldwork_start": "2026-11-28",
+   "fieldwork_end": "2026-11-30",
+   "published_at": "2026-12-02 05:00",
+   "sample_size": 2001,
+   "response_rate_pct": 3.1
+  },
+  "17388": {
+   "ntt": 19651,
+   "reg_no": 17388,
+   "pollster": "(주)리서치뷰",
+   "sponsor": "리서치뷰",
+   "mode": "무선 ARS",
+   "frame": "무선전화번호 RDD",
+   "title": "전국 정기(정례)조사 정당지지도 국회의원선거",
+   "registered": "2026-12-01",
+   "area": "전국",
+   "status": "awaiting_results",
+   "fieldwork_start": "2026-11-28",
+   "fieldwork_end": "2026-11-30",
+   "published_at": "2026-12-01 07:00",
+   "sample_size": 1000,
+   "response_rate_pct": 2.1,
+   "question": "06. 2028년 4월 제23대 총선과 관련한 다음 두 가지 견해 중 어떤 견해에 더 공감하십니까?",
+   "options": [
+    "정부ㆍ여당에 힘을 실어줘야 한다",
+    "정부ㆍ여당을 심판해야 한다",
+    "모름/기타"
+   ],
+   "option_roles": [
+    "support",
+    "check",
+    "other"
+   ]
+  },
+  "17387": {
+   "ntt": 19650,
+   "reg_no": 17387,
+   "pollster": "여론조사공정(주)",
+   "sponsor": "펜앤마이크",
+   "mode": "무선 ARS",
+   "frame": "무선전화번호 RDD",
+   "title": "전국 정기(정례)조사 정당지지도",
+   "registered": "2026-11-30",
+   "area": "전국",
+   "status": "no_target_question",
+   "fieldwork_start": "2026-11-29",
+   "fieldwork_end": "2026-11-30",
+   "published_at": "2026-12-01 08:00",
+   "sample_size": 1003,
+   "response_rate_pct": 2.7
   }
  }
 }
