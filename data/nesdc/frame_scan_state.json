@@ -1,5 +1,5 @@
 {
- "last_reg_no": 17391,
+ "last_reg_no": 17392,
  "since": "2026-09-01",
  "polls": {
   "17354": {
@@ -3142,6 +3142,23 @@
    "published_at": "2026-12-03 06:00",
    "sample_size": 1034,
    "response_rate_pct": 1.8
+  },
+  "17392": {
+   "ntt": 19655,
+   "reg_no": 17392,
+   "pollster": "한국갤럽조사연구소",
+   "sponsor": "한국갤럽 자체 조사",
+   "mode": "무선전화면접",
+   "frame": "무선전화번호 휴대전화 가상번호",
+   "title": "전국 정기(정례)조사 정당지지도",
+   "registered": "2026-12-03",
+   "area": "전국",
+   "status": "no_target_question",
+   "fieldwork_start": "2026-12-01",
+   "fieldwork_end": "2026-12-03",
+   "published_at": "2026-12-04 10:00",
+   "sample_size": 1000,
+   "response_rate_pct": 10.3
   }
  }
 }
