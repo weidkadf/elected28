@@ -1,5 +1,5 @@
 {
- "last_reg_no": 17393,
+ "last_reg_no": 17395,
  "since": "2026-09-01",
  "polls": {
   "17354": {
@@ -3176,6 +3176,30 @@
    "published_at": "2026-12-06 14:00",
    "sample_size": 1007,
    "response_rate_pct": 2.7
+  },
+  "17395": {
+   "ntt": 19657,
+   "reg_no": 17395,
+   "pollster": "(주)여론조사꽃",
+   "sponsor": "(주)여론조사꽃",
+   "mode": "무선전화면접",
+   "frame": "무선전화번호 휴대전화 가상번호",
+   "title": "전국 정기(정례)조사 정당지지도 대통령선거",
+   "registered": "2026-12-05",
+   "area": "전국",
+   "status": "excluded_pollster"
+  },
+  "17394": {
+   "ntt": 19658,
+   "reg_no": 17394,
+   "pollster": "(주)여론조사꽃",
+   "sponsor": "(주)여론조사꽃",
+   "mode": "무선 ARS",
+   "frame": "무선전화번호 RDD",
+   "title": "전국 정기(정례)조사 정당지지도 대통령선거",
+   "registered": "2026-12-05",
+   "area": "전국",
+   "status": "excluded_pollster"
   }
  }
 }
