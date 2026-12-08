@@ -2,7 +2,7 @@
   "project": "Election23_Model",
   "version": "0.5.1",
   "engine_version": "0.5.0",
-  "as_of": "2026-11-22",
+  "as_of": "2026-12-08",
   "timezone": "Asia/Seoul",
   "baseline_election": "2024-04-10",
   "baseline_district_count": 254,

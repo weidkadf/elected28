@@ -2,9 +2,9 @@
  "source": {
   "file": "data/nesdc/nesdc_major_data_national.xlsx",
   "board": "https://www.nesdc.go.kr/portal/bbs/B0000025/list.do?menuNo=200500",
-  "n_rows": 1608,
+  "n_rows": 1618,
   "first_fieldwork_end": "2023-10-30",
-  "last_fieldwork_end": "2026-11-28",
+  "last_fieldwork_end": "2026-12-05",
   "excluded_pollsters": "여론조사꽃"
  },
  "definition": "ratio = 조국혁신당 / (더불어민주당 + 조국혁신당) in national party support; pooled in logit, within pollster then quality-weighted",
@@ -43,37 +43,37 @@
  },
  "current": {
   "window": [
-   "2026-10-31",
-   "2026-11-28"
+   "2026-11-07",
+   "2026-12-05"
   ],
   "all": {
-   "ratio": 0.1592,
-   "logit": -1.6642,
-   "n_polls": 28,
+   "ratio": 0.1646,
+   "logit": -1.6245,
+   "n_polls": 29,
    "n_pollsters": 13,
-   "jk_mean_pct": 6.1
+   "jk_mean_pct": 6.36
   },
   "ARS": {
-   "ratio": 0.166,
-   "logit": -1.6143,
-   "n_polls": 21,
+   "ratio": 0.1717,
+   "logit": -1.5735,
+   "n_polls": 22,
    "n_pollsters": 10,
-   "jk_mean_pct": 6.82
+   "jk_mean_pct": 7.08
   },
   "CATI": {
-   "ratio": 0.0886,
-   "logit": -2.3312,
+   "ratio": 0.0903,
+   "logit": -2.3095,
    "n_polls": 6,
    "n_pollsters": 3,
-   "jk_mean_pct": 3.5
+   "jk_mean_pct": 3.67
   }
  },
  "list_vote_uplift_logit": 1.0141,
  "swing_logit_by_mode": {
-  "ARS": -0.6063,
-  "CATI": -0.9602
+  "ARS": -0.5655,
+  "CATI": -0.9385
  },
- "swing_logit": -0.6951,
+ "swing_logit": -0.6591,
  "scenarios": {
   "fixed_2024": {
    "ratio": 0.4761,
@@ -81,14 +81,14 @@
    "basis": "NEC 2024 list vote"
   },
   "poll_swing": {
-   "ratio": 0.312,
+   "ratio": 0.3197,
    "label": "여론 변화 반영",
    "basis": "2024 list ratio moved by the within-mode change in poll ratio, pre-2024 window -> current window",
-   "ratio_ARS_only": 0.3313,
-   "ratio_CATI_only": 0.2581
+   "ratio_ARS_only": 0.3404,
+   "ratio_CATI_only": 0.2622
   },
   "poll_direct": {
-   "ratio": 0.1592,
+   "ratio": 0.1646,
    "label": "현재 지지율 그대로",
    "basis": "current pooled poll ratio; no list-vote uplift (2024 polls understated 조국혁신당 list vote)"
   }
@@ -130,11 +130,18 @@
    "jk_mean_pct": 5.27
   },
   "2026-11": {
-   "ratio": 0.1592,
-   "logit": -1.6642,
-   "n_polls": 28,
+   "ratio": 0.1611,
+   "logit": -1.65,
+   "n_polls": 32,
    "n_pollsters": 13,
-   "jk_mean_pct": 6.1
+   "jk_mean_pct": 6.22
+  },
+  "2026-12": {
+   "ratio": 0.1807,
+   "logit": -1.5117,
+   "n_polls": 4,
+   "n_pollsters": 4,
+   "jk_mean_pct": 7.15
   }
  },
  "reform": {
@@ -165,45 +172,45 @@
   },
   "current": {
    "all": {
-    "ratio": 0.0264,
-    "logit": -3.6085,
-    "n_polls": 28,
+    "ratio": 0.026,
+    "logit": -3.625,
+    "n_polls": 29,
     "n_pollsters": 13,
-    "ref_mean_pct": 2.23
+    "ref_mean_pct": 2.21
    },
    "ARS": {
-    "ratio": 0.0267,
-    "logit": -3.5955,
-    "n_polls": 21,
+    "ratio": 0.0263,
+    "logit": -3.613,
+    "n_polls": 22,
     "n_pollsters": 10,
-    "ref_mean_pct": 2.28
+    "ref_mean_pct": 2.26
    },
    "CATI": {
-    "ratio": 0.0241,
-    "logit": -3.7005,
+    "ratio": 0.024,
+    "logit": -3.7037,
     "n_polls": 6,
     "n_pollsters": 3,
     "ref_mean_pct": 2.0
    }
   },
   "swing_logit_by_mode": {
-   "ARS": -0.1159,
-   "CATI": -0.0762
+   "ARS": -0.1334,
+   "CATI": -0.0794
   },
-  "swing_logit": -0.1059,
+  "swing_logit": -0.1198,
   "scenarios": {
    "fixed_2024": {
     "share_pct": 3.61,
     "label": "2024 득표 고정"
    },
    "poll_swing": {
-    "share_pct": 3.26,
+    "share_pct": 3.22,
     "label": "여론 변화 반영",
-    "share_pct_ARS_only": 3.23,
-    "share_pct_CATI_only": 3.35
+    "share_pct_ARS_only": 3.17,
+    "share_pct_CATI_only": 3.34
    },
    "poll_direct": {
-    "share_pct": 2.64,
+    "share_pct": 2.6,
     "label": "현재 지지율 그대로"
    }
   },
@@ -244,10 +251,17 @@
     "ref_mean_pct": 1.97
    },
    "2026-11": {
-    "ratio": 0.0264,
-    "logit": -3.6085,
-    "n_polls": 28,
+    "ratio": 0.0261,
+    "logit": -3.6175,
+    "n_polls": 32,
     "n_pollsters": 13,
+    "ref_mean_pct": 2.23
+   },
+   "2026-12": {
+    "ratio": 0.0253,
+    "logit": -3.653,
+    "n_polls": 4,
+    "n_pollsters": 4,
     "ref_mean_pct": 2.23
    }
   }

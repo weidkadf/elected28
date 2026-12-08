@@ -1,6 +1,6 @@
 {
   "schema_version": "frame_polls_multi_1",
-  "as_of": "2026-11-22",
+  "as_of": "2026-12-08",
   "timezone": "Asia/Seoul",
   "purpose": "v0.3.0 여론 집계층 입력. 제23대 총선 대상 정부지원·견제(및 유사) 문항만. 정당지지도 없음.",
   "target_election": {"name": "제23대 국회의원선거", "date": "2028-04-12",
@@ -90,12 +90,21 @@
       "response_rate": 0.025,
       "scope": "national",
       "wording_class": "B_judgment",
-      "question_exact": null,
-      "options_exact": {"support": "정부·여당에 힘을 실어줘야 한다", "check": "정부·여당을 심판해야 한다"},
-      "shares": {"support": 0.391, "check": 0.499, "dk": 0.110},
-      "source_url": "https://www.pennmike.com/news/articleView.html?idxno=126831",
-      "verification_status": "secondary_only_press_report",
-      "notes": "질문 원문 미확보. 심판 표현."
+      "question_exact": "2028년 4월 제23대 총선과 관련한 다음 두 가지 견해 중 어떤 견해에 더 공감하십니까?",
+      "options_exact": {
+        "support": "정부ㆍ여당에 힘을 실어줘야 한다",
+        "check": "정부ㆍ여당을 심판해야 한다",
+        "dk": "모름/기타"
+      },
+      "shares": {
+        "support": 0.391,
+        "check": 0.499,
+        "dk": 0.11
+      },
+      "source_url": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=19492&menuNo=200467",
+      "verification_status": "primary_nesdc_verified_2026-12-08",
+      "notes": "질문지 1쪽 6번과 결과분석 11쪽의 전국 행을 대조했다. 자동 추출에서 결과표를 읽지 못해 MuPDF로 원문 수치를 확인했다.",
+      "nesdc_reg_no": 17249
     },
     {
       "poll_id": "researchview_20260930_judgment_national",
@@ -137,6 +146,35 @@
       "nesdc_reg_no": 17348,
       "verification_status": "primary_nesdc_verified_2026-11-14",
       "notes": "여심위 등록번호 17348 원문 대조: 질문지 문6(보기 1~2 로테이션), 결과분석 p.11 표3 '2026년 10월(11/07~08)' 행. 조사일시 11-07 12~22시·11-08 12~20시, 최초 공표·보도 지정일시 2026-11-10 07:00, 응답률 2.9%. 결과표 권역값은 outputs/frame_candidates.json에 있으나 권역 구분이 갤럽과 달라(강원/제주 통합) 등록하지 않음. 자동 스캔 후보를 원문과 대조해 등록."
+    },
+    {
+      "poll_id": "researchview_20261130_judgment_national",
+      "pollster": "리서치뷰",
+      "sponsor": "리서치뷰 정기조사",
+      "mode": "ARS_RDD",
+      "sampling_frame": "무선 RDD 100%",
+      "fieldwork_start": "2026-11-28",
+      "fieldwork_end": "2026-11-30",
+      "published_at": "2026-12-01",
+      "sample_size": 1000,
+      "response_rate": 0.021,
+      "scope": "national",
+      "wording_class": "B_judgment",
+      "question_exact": "2028년 4월 제23대 총선과 관련한 다음 두 가지 견해 중 어떤 견해에 더 공감하십니까?",
+      "options_exact": {
+        "support": "정부ㆍ여당에 힘을 실어줘야 한다",
+        "check": "정부ㆍ여당을 심판해야 한다",
+        "dk": "모름/기타"
+      },
+      "shares": {
+        "support": 0.325,
+        "check": 0.564,
+        "dk": 0.111
+      },
+      "source_url": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=19651&menuNo=200467",
+      "nesdc_reg_no": 17388,
+      "verification_status": "primary_nesdc_verified_2026-12-08",
+      "notes": "최초 공표·보도 지정일시 2026-12-01 07:00 KST. 질문지 1쪽 6번(보기 1~2 로테이션)과 결과분석 11쪽 표 3의 2026년 11월(11/28~30) 전국 행을 대조했다. 강원·제주 통합 권역은 갤럽과 구분이 달라 전국값만 등록했다."
     }
   ],
   "search_log": [
@@ -144,6 +182,11 @@
     {"date": "2026-11-05", "query": "리얼미터·한국리서치·에이스리서치·조원씨앤아이 2028 총선 견제/지원", "result": "미발견"},
     {"date": "2026-11-05", "query": "한국갤럽 679·680호 총선 결과 기대", "result": "미발견(678호가 최신 해당 문항)"},
     {"date": "2026-11-14", "query": "여심위 등록 전국 조사 2026-10-01~11-13 질문지 자동 스캔(57건, 여론조사꽃 제외)", "result": "해당 문항 4건(갤럽 17313, 한길 17330, 리서치뷰 17292·17348). 17348 등록"},
-    {"date": "2026-11-22", "query": "여심위 등록 전국 조사 2026-11-14~21 자동 스캔 + 웹 검색", "result": "갤럽 17369(683호) 정부지원·견제 37/47/16 원문 대조 후 등록. 그 밖의 등록 조사에는 해당 문항 없음"}
+    {"date": "2026-11-22", "query": "여심위 등록 전국 조사 2026-11-14~21 자동 스캔 + 웹 검색", "result": "갤럽 17369(683호) 정부지원·견제 37/47/16 원문 대조 후 등록. 그 밖의 등록 조사에는 해당 문항 없음"},
+    {
+      "date": "2026-12-08",
+      "query": "여심위 등록 전국 조사 자동 스캔 및 GitHub 이슈 #1·#4·#5 원문 대조",
+      "result": "스캔 신규 등록 0건. 갤럽 17369(#1)는 37/47/16이 기존 등록값과 일치했다. 리서치뷰 17388(#4·#5)은 같은 조사로, 원문 확인 후 32.5/56.4/11.1을 B등급 문항에 한 번 등록했다. 17249는 MuPDF로 결과표를 대조하고 문항 원문을 보완했으며 39.1/49.9/11.0을 확인했다. 17348·17330·17313·17292는 기등록 조사다. 강원·제주 통합 권역은 갤럽과 구분이 달라 전국값만 등록했다."
+    }
   ]
 }
