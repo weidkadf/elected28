@@ -1,5 +1,5 @@
 {
- "last_reg_no": 17395,
+ "last_reg_no": 17397,
  "since": "2026-09-01",
  "polls": {
   "17354": {
@@ -3200,6 +3200,23 @@
    "registered": "2026-12-05",
    "area": "전국",
    "status": "excluded_pollster"
+  },
+  "17397": {
+   "ntt": 19660,
+   "reg_no": 17397,
+   "pollster": "케이에스오아이 주식회사(한국사회여론연구소)",
+   "sponsor": "케이에스오아이 주식회사(한국사회여론연구소)",
+   "mode": "무선 ARS",
+   "frame": "무선전화번호 가상번호",
+   "title": "전국 정기(정례)조사 정당지지도",
+   "registered": "2026-12-08",
+   "area": "전국",
+   "status": "no_target_question",
+   "fieldwork_start": "2026-12-07",
+   "fieldwork_end": "2026-12-08",
+   "published_at": "2026-12-09 08:00",
+   "sample_size": 1000,
+   "response_rate_pct": 5.7
   }
  }
 }
