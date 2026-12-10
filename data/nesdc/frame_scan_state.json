@@ -1,5 +1,5 @@
 {
- "last_reg_no": 17397,
+ "last_reg_no": 17399,
  "since": "2026-09-01",
  "polls": {
   "17354": {
@@ -3217,6 +3217,40 @@
    "published_at": "2026-12-09 08:00",
    "sample_size": 1000,
    "response_rate_pct": 5.7
+  },
+  "17399": {
+   "ntt": 19662,
+   "reg_no": 17399,
+   "pollster": "(주)한국리서치",
+   "sponsor": "(주)한국리서치/케이스탯리서치/(주)코리아리서치인터내셔널/(주)엠브레인퍼블릭",
+   "mode": "무선전화면접",
+   "frame": "무선전화번호 휴대전화 가상번호",
+   "title": "전국 정기(정례)조사 정당지지도 (사회 현안 등)",
+   "registered": "2026-12-10",
+   "area": "전국",
+   "status": "no_target_question",
+   "fieldwork_start": "2026-12-07",
+   "fieldwork_end": "2026-12-09",
+   "published_at": "2026-12-10 11:00",
+   "sample_size": 1001,
+   "response_rate_pct": 19.4
+  },
+  "17398": {
+   "ntt": 19661,
+   "reg_no": 17398,
+   "pollster": "(주)코리아정보리서치",
+   "sponsor": "천지일보",
+   "mode": "무선 ARS",
+   "frame": "무선전화번호 RDD",
+   "title": "전국 정기(정례)조사 대통령선거 정당지지도 국정현안 등",
+   "registered": "2026-12-09",
+   "area": "전국",
+   "status": "no_target_question",
+   "fieldwork_start": "2026-12-07",
+   "fieldwork_end": "2026-12-08",
+   "published_at": "2026-12-10 01:00",
+   "sample_size": 1004,
+   "response_rate_pct": 2.8
   }
  }
 }
