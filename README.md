@@ -95,6 +95,8 @@
 
 ## 재현
 
+전체 테스트에는 Git에 포함된 선관위 원본과 별도로 한국갤럽 조사 6건, 공직선거법 별표 1 두 연도의 PDF가 필요하다. `python scripts/fetch_test_pdfs.py --dry-run`으로 누락 여부를 확인한 뒤 `python scripts/fetch_test_pdfs.py`를 실행한다. 저장소에 기록한 SHA-256과 일치하는 원문만 저장하며 기존 파일은 덮어쓰지 않는다.
+
 ```bash
 python -m pip install -r requirements.txt        # numpy; v0.3.0 스크립트는 scipy, matplotlib 추가
 python scripts/extract_gallup_series.py          # pdftotext(poppler) 필요
