@@ -1,5 +1,5 @@
 {
- "last_reg_no": 17401,
+ "last_reg_no": 17402,
  "since": "2026-09-01",
  "polls": {
   "17354": {
@@ -3370,6 +3370,23 @@
    "published_at": "2026-12-11 10:00",
    "sample_size": 1003,
    "response_rate_pct": 10.7
+  },
+  "17402": {
+   "ntt": 19665,
+   "reg_no": 17402,
+   "pollster": "(주)리얼미터",
+   "sponsor": "아시아경제",
+   "mode": "무선 ARS",
+   "frame": "무선전화번호 RDD",
+   "title": "전국 정기(정례)조사 정당지지도 12월 2주차 주간집계",
+   "registered": "2026-12-11",
+   "area": "전국",
+   "status": "no_target_question",
+   "fieldwork_start": "2026-12-10",
+   "fieldwork_end": "2026-12-11",
+   "published_at": "2026-12-13 14:00",
+   "sample_size": 1012,
+   "response_rate_pct": 2.8
   }
  }
 }
