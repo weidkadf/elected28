@@ -1,5 +1,5 @@
 {
- "last_reg_no": 17407,
+ "last_reg_no": 17410,
  "since": "2026-09-01",
  "polls": {
   "17354": {
@@ -3428,6 +3428,57 @@
    "registered": "2026-12-12",
    "area": "전국",
    "status": "excluded_pollster"
+  },
+  "17410": {
+   "ntt": 19674,
+   "reg_no": 17410,
+   "pollster": "한길리서치",
+   "sponsor": "쿠키뉴스",
+   "mode": "무선 ARS",
+   "frame": "무선전화번호 RDD",
+   "title": "전국 정당지지도 정기(정례)조사",
+   "registered": "2026-12-15",
+   "area": "전국",
+   "status": "no_target_question",
+   "fieldwork_start": "2026-12-12",
+   "fieldwork_end": "2026-12-14",
+   "published_at": "2026-12-16 05:00",
+   "sample_size": 1000,
+   "response_rate_pct": 2.3
+  },
+  "17409": {
+   "ntt": 19673,
+   "reg_no": 17409,
+   "pollster": "조원씨앤아이",
+   "sponsor": "스트레이트뉴스",
+   "mode": "무선 ARS",
+   "frame": "무선전화번호 RDD",
+   "title": "전국 정기(정례)조사 정당지지도 대통령선거",
+   "registered": "2026-12-15",
+   "area": "전국",
+   "status": "no_target_question",
+   "fieldwork_start": "2026-12-12",
+   "fieldwork_end": "2026-12-14",
+   "published_at": "2026-12-16 05:00",
+   "sample_size": 2001,
+   "response_rate_pct": 3.4
+  },
+  "17408": {
+   "ntt": 19672,
+   "reg_no": 17408,
+   "pollster": "여론조사공정(주)",
+   "sponsor": "펜앤마이크",
+   "mode": "무선 ARS",
+   "frame": "무선전화번호 RDD",
+   "title": "전국 정기(정례)조사 정당지지도",
+   "registered": "2026-12-14",
+   "area": "전국",
+   "status": "no_target_question",
+   "fieldwork_start": "2026-12-13",
+   "fieldwork_end": "2026-12-14",
+   "published_at": "2026-12-15 08:00",
+   "sample_size": 1003,
+   "response_rate_pct": 3.6
   }
  }
 }
