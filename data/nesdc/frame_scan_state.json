@@ -1,5 +1,5 @@
 {
- "last_reg_no": 17410,
+ "last_reg_no": 17413,
  "since": "2026-09-01",
  "polls": {
   "17354": {
@@ -3479,6 +3479,57 @@
    "published_at": "2026-12-15 08:00",
    "sample_size": 1003,
    "response_rate_pct": 3.6
+  },
+  "17413": {
+   "ntt": 19679,
+   "reg_no": 17413,
+   "pollster": "(주)제로투원파트너스",
+   "sponsor": "KPI뉴스",
+   "mode": "무선 ARS",
+   "frame": "무선전화번호 RDD",
+   "title": "전국 정당지지도",
+   "registered": "2026-12-17",
+   "area": "전국",
+   "status": "no_target_question",
+   "fieldwork_start": "2026-12-16",
+   "fieldwork_end": "2026-12-17",
+   "published_at": "2026-12-17 17:00",
+   "sample_size": 1004,
+   "response_rate_pct": 1.5
+  },
+  "17412": {
+   "ntt": 19677,
+   "reg_no": 17412,
+   "pollster": "(주)코리아정보리서치",
+   "sponsor": "천지일보",
+   "mode": "무선 ARS",
+   "frame": "무선전화번호 RDD",
+   "title": "전국 정기(정례)조사 대통령선거 정당지지도 국정현안 등",
+   "registered": "2026-12-16",
+   "area": "전국",
+   "status": "no_target_question",
+   "fieldwork_start": "2026-12-14",
+   "fieldwork_end": "2026-12-15",
+   "published_at": "2026-12-17 01:00",
+   "sample_size": 1001,
+   "response_rate_pct": 4.2
+  },
+  "17411": {
+   "ntt": 19676,
+   "reg_no": 17411,
+   "pollster": "미디어토마토",
+   "sponsor": "뉴스토마토",
+   "mode": "무선 ARS",
+   "frame": "무선전화번호 RDD",
+   "title": "전국 정기(정례)조사 정당지지도",
+   "registered": "2026-12-16",
+   "area": "전국",
+   "status": "no_target_question",
+   "fieldwork_start": "2026-12-14",
+   "fieldwork_end": "2026-12-15",
+   "published_at": "2026-12-17 06:00",
+   "sample_size": 1032,
+   "response_rate_pct": 2.2
   }
  }
 }
