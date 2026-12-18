@@ -25,6 +25,7 @@ OPP_TARGET = re.compile(r'야당\S{0,3}\s*(심판|견제)')
 QMARK = re.compile(r'^\s*(\[|Q\s*\d|문\s*\d|SQ\s*\d|0\d\.|[A-Z]\d{1,2}(-\d)?\.\s|\d{1,2}\.\s.*\?\s*$)')
 OPT = re.compile(r'^\s*(?:[①-⑨]|\d\)|\(\d\)|\d\.(?=\s))\s*(?:번\s*[,.]?)?\s*(.+?)\s*$')
 ARS_TAIL = re.compile(r'\s*(?:이|라)?면\s*\d+\)?\s*번.*$')
+TRAILING_NUMBER_OPT = re.compile(r'\s*([^,]+?)\s*(?:이|라)?면\s*\d{1,2}\s*번(?:을\s*눌러\S*)?[,.]?')
 VOTEQ = re.compile(r'(총선|국회의원\s*선거).{0,80}(어느|어떤)\s*정당.{0,40}(투표|찍|뽑)')
 PARTIES = ('더불어민주당', '국민의힘', '조국혁신당', '개혁신당', '진보당', '기타정당', '없음', '모름')
 PARTY_PATTERNS = (('더불어민주당', r'민주당'), ('국민의힘', r'국민의힘'), ('조국혁신당', r'조국'), ('개혁신당', r'개혁'),
@@ -123,11 +124,13 @@ def options(block):
             else:
                 opts.append(m.group(1))
         elif opts and not re.match(r'[(\[※*]', l) and len(opts[-1]) < 60: opts[-1] += ' ' + l
+    if not opts:
+        return [m.group(1) for l in block[1:] if TRAILING_NUMBER_OPT.match(l) for m in TRAILING_NUMBER_OPT.finditer(l)]
     return [ARS_TAIL.sub('', o).strip(' ,.') for o in opts]
 
 
 def question_text(block):
-    first_opt = next((j for j, l in enumerate(block) if j and OPT.match(l)), len(block))
+    first_opt = next((j for j, l in enumerate(block) if j and (OPT.match(l) or TRAILING_NUMBER_OPT.match(l))), len(block))
     return re.sub(r'\s+', ' ', ' '.join(l for l in block[:first_opt] if not l.startswith(('호명', '(☞'))))[:400]
 
 
@@ -210,7 +213,7 @@ def frame_head(head):
 
 
 def vote_head(head):
-    return bool(re.search(r'총선|국회의원', head) and re.search(r'투표|찍|뽑', head) and not re.search(r'않|절대|싫', head))
+    return bool(re.search(r'총선|국회의원', head) and re.search(r'투표|찍|뽑|지지정당', head) and not re.search(r'않|절대|싫', head))
 
 
 def read_table(text, opts, head_ok=frame_head, fieldwork_end=None):

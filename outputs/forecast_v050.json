@@ -2,7 +2,7 @@
   "schema_version": "forecast_v050_1",
   "engine_version": "0.5.0",
   "forecast_status": "not_estimable",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-18",
   "target_election_date": "2028-04-12",
   "headline": {
     "majority_thresholds_main": {
@@ -113,24 +113,24 @@
   },
   "inputs": {
     "frame_change_by_scope_main": {
-      "서울": -0.5005741392267142,
+      "서울": -0.5005741392267141,
       "인천/경기": -0.5283540987463176,
-      "강원": -0.462477906051998,
-      "대전/세종/충청": -0.3879819655593343,
+      "강원": -0.4624779060519979,
+      "대전/세종/충청": -0.38798196555933423,
       "광주/전라": -0.6453207675260336,
-      "대구/경북": -0.4093675720696957,
+      "대구/경북": -0.4093675720696956,
       "부산/울산/경남": -0.42259242088749205,
-      "제주": -0.462477906051998
+      "제주": -0.4624779060519979
     },
     "frame_change_by_scope_A_plus_B": {
-      "서울": -0.5860991665064822,
-      "인천/경기": -0.6138791260260855,
-      "강원": -0.548002933331766,
-      "대전/세종/충청": -0.47350699283910225,
-      "광주/전라": -0.7308457948058016,
-      "대구/경북": -0.49489259934946367,
-      "부산/울산/경남": -0.50811744816726,
-      "제주": -0.548002933331766
+      "서울": -0.586099166506482,
+      "인천/경기": -0.6138791260260854,
+      "강원": -0.5480029333317658,
+      "대전/세종/충청": -0.4735069928391021,
+      "광주/전라": -0.7308457948058015,
+      "대구/경북": -0.49489259934946345,
+      "부산/울산/경남": -0.5081174481672599,
+      "제주": -0.5480029333317658
     },
     "current_polls_main": [
       "gallup_678_frame_national",
@@ -1188,8 +1188,8 @@
       },
       "turnout_adjustment": {
         "baseline_shift_logit": -0.019188993388004318,
-        "current_shift_logit": 0.0727441895311758,
-        "net_change_effect_logit": 0.09193318291918012
+        "current_shift_logit": 0.07274418953117578,
+        "net_change_effect_logit": 0.0919331829191801
       }
     },
     "sens_baseline_2024_only_245": {
@@ -2200,8 +2200,8 @@
       },
       "turnout_adjustment": {
         "baseline_shift_logit": -0.019188993388004318,
-        "current_shift_logit": 0.0727441895311758,
-        "net_change_effect_logit": 0.09193318291918012
+        "current_shift_logit": 0.07274418953117578,
+        "net_change_effect_logit": 0.0919331829191801
       }
     },
     "sens_wording_A_plus_B": {
@@ -3212,8 +3212,8 @@
       },
       "turnout_adjustment": {
         "baseline_shift_logit": -0.019188993388004318,
-        "current_shift_logit": 0.0727441895311758,
-        "net_change_effect_logit": 0.09193318291918012
+        "current_shift_logit": 0.07274418953117578,
+        "net_change_effect_logit": 0.0919331829191801
       }
     },
     "sens_wording_A_plus_B_quality_v03_assumed": {
@@ -4224,8 +4224,8 @@
       },
       "turnout_adjustment": {
         "baseline_shift_logit": -0.019188993388004318,
-        "current_shift_logit": 0.0727441895311758,
-        "net_change_effect_logit": 0.09193318291918012
+        "current_shift_logit": 0.07274418953117578,
+        "net_change_effect_logit": 0.0919331829191801
       }
     },
     "sens_wording_A_plus_B_quality_equal": {
@@ -5236,8 +5236,8 @@
       },
       "turnout_adjustment": {
         "baseline_shift_logit": -0.019188993388004318,
-        "current_shift_logit": 0.0727441895311758,
-        "net_change_effect_logit": 0.09193318291918012
+        "current_shift_logit": 0.07274418953117578,
+        "net_change_effect_logit": 0.0919331829191801
       }
     },
     "sens_no_dong_turnout_reweight": {
@@ -6248,8 +6248,8 @@
       },
       "turnout_adjustment": {
         "baseline_shift_logit": -0.019188993388004318,
-        "current_shift_logit": 0.0727441895311758,
-        "net_change_effect_logit": 0.09193318291918012
+        "current_shift_logit": 0.07274418953117578,
+        "net_change_effect_logit": 0.0919331829191801
       }
     },
     "optional_fundamentals_prior": {
@@ -7260,8 +7260,8 @@
       },
       "turnout_adjustment": {
         "baseline_shift_logit": -0.019188993388004318,
-        "current_shift_logit": 0.0727441895311758,
-        "net_change_effect_logit": 0.09193318291918012
+        "current_shift_logit": 0.07274418953117578,
+        "net_change_effect_logit": 0.0919331829191801
       }
     }
   },
@@ -11334,7 +11334,7 @@
   "config": {
     "comparison_type": "government_frame_v050",
     "engine_version": "0.5.0",
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-18",
     "target_election_date": "2028-04-12",
     "baseline_information": {
       "election_date": "2024-04-10",
@@ -11362,7 +11362,7 @@
       ],
       "baseline_as_of": "2024-04-10",
       "current_national_file": "data/frame_polls_v050.json",
-      "current_regional_source": "data/polls.json (Gallup 678·683 regional tables only)",
+      "current_regional_source": "data/polls.json (Gallup 678·683·687 regional tables only)",
       "aggregator": {
         "half_life_days": "adaptive",
         "house_effect_shrinkage_k": 2.0,
@@ -11449,7 +11449,8 @@
       ],
       "current_waves": [
         "678",
-        "683"
+        "683",
+        "687"
       ],
       "kappa_aligned_main": 1.0,
       "sensitivity_kappa": [

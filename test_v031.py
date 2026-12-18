@@ -16,7 +16,7 @@ class CrosstabTests(unittest.TestCase):
         cls.waves = TO.load()
 
     def test_waves_and_cells_reproduce_published_totals(self):
-        self.assertEqual(sorted(self.waves), ['392', '394', '395', '578', '579', '580', '662', '663', '664', '678', '683'])
+        self.assertEqual(sorted(self.waves), ['392', '394', '395', '578', '579', '580', '662', '663', '664', '678', '683', '687'])
         for w, v in self.waves.items():
             fr = v['frame_by_party']
             tot = fr['total']
