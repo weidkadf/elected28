@@ -36,13 +36,14 @@ def current_frames(cfg, wording_classes):
     fi = cfg['frame_inputs']
     multi = load_json(fi['current_national_file'])['polls']
     comp = cfg['roles']['current']['democratic_component']
-    agg = FA.aggregate(multi, cfg['as_of'], comp, {**fi['aggregator'], 'wording_classes': wording_classes})
+    cutoff = FA.information_cutoff(cfg)
+    agg = FA.aggregate(multi, cutoff, comp, {**fi['aggregator'], 'wording_classes': wording_classes})
     pol = load_json('data/polls.json')
     gall = [FA.gallup_to_generic(p) for p in pol['polls'] if p['question_type'] == 'government_frame'
             and p['poll_id'].startswith('gallup_6')]
     nat = [p for p in gall if p['scope'] == 'national']
     reg = [{**p, 'suppressed': bool(p.get('suppressed')) or not p['shares']} for p in gall if p['scope'] != 'national']
-    dev = FA.regional_deviations(nat, reg, cfg['as_of'], comp, fi['regional_shrinkage_k'], agg['config']['half_life_days'])
+    dev = FA.regional_deviations(nat, reg, cutoff, comp, fi['regional_shrinkage_k'], agg['config']['half_life_days'])
     return agg, dev
 
 

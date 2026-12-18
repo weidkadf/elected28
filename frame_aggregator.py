@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 from __future__ import annotations
 import math
-from datetime import date
+from datetime import date, datetime, time, timedelta
 
 DEFAULTS = {
     'half_life_days': 28.0,
@@ -22,7 +22,7 @@ def sigmoid(x):
 
 
 def d(s):
-    return date.fromisoformat(s)
+    return datetime.fromisoformat(s).date()
 
 
 def dem_coordinate(poll, democratic_component):
@@ -37,9 +37,21 @@ def dem_coordinate(poll, democratic_component):
     return q, n
 
 
+def information_cutoff(cfg):
+    return f"{cfg['as_of']}T{cfg['as_of_time']}" if cfg.get('as_of_time') else cfg['as_of']
+
+
+def usable_from(poll):
+    day = date.fromisoformat(poll['published_at'])
+    if poll.get('published_time'):
+        return datetime.combine(day, time.fromisoformat(poll['published_time']))
+    return datetime.combine(day + timedelta(days=1), time())
+
+
 def available(polls, as_of):
-    cut = d(as_of)
-    return [p for p in polls if d(p['published_at']) < cut and d(p['fieldwork_end']) < cut]
+    """Polls public by as_of (KST). A date-only as_of means 00:00 that day; a poll without published_time counts from the next day."""
+    cut = datetime.fromisoformat(as_of)
+    return [p for p in polls if usable_from(p) <= cut and d(p['fieldwork_end']) < cut.date()]
 
 
 def adaptive_half_life(polls, as_of, dense=14.0, sparse=28.0, window=28, min_polls=3):

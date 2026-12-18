@@ -82,6 +82,7 @@
       "fieldwork_start": "2026-12-15",
       "fieldwork_end": "2026-12-17",
       "published_at": "2026-12-18",
+      "published_time": "10:00",
       "sample_size": 1004,
       "response_rate": 0.12,
       "scope": "national",
@@ -99,7 +100,7 @@
       "source_url": "https://www.gallup.co.kr/dir/GallupKoreaDaily/GallupKoreaDailyOpinion_687(20261218).pdf",
       "nesdc_reg_no": 17414,
       "verification_status": "한국갤럽 공식 교차집계표 PDF p.14 및 게시 표(Daily_687_C1.png) 원문 대조 (2026-12-18)",
-      "notes": "데일리 오피니언 687호(2026년 12월 3주). 683호와 같은 문항·보기(로테이션). 최초 공표 2026-12-18 10:00 KST라 공표일 < 기준일 규칙에 따라 기준일 2026-12-19부터 집계에 들어간다. 여심위 결과표는 확인 당시 미공개였다. 권역값은 data/polls.json gallup_687_frame_*."
+      "notes": "데일리 오피니언 687호(2026년 12월 3주). 683호와 같은 문항·보기(로테이션). 최초 공표 2026-12-18 10:00 KST(여심위 등록정보)를 published_time에 적어 같은 날 10:00 이후 기준시각부터 집계에 들어간다. 여심위 결과표는 확인 당시 미공개였다. 권역값은 data/polls.json gallup_687_frame_*."
     },
     {
       "poll_id": "hangil_20261026_frame_national",

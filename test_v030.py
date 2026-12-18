@@ -29,6 +29,16 @@ class AggregatorTests(unittest.TestCase):
         agg = FA.aggregate(ps, '2026-10-05', 'support')
         self.assertEqual([p['poll_id'] for p in agg['polls_used']], ['a'])
 
+    def test_same_day_poll_needs_release_time_and_cutoff_time(self):
+        old = poll('old', 'X', '2026-10-01', '2026-10-02', .4, .5)
+        untimed = poll('untimed', 'Y', '2026-10-04', '2026-10-05', .3, .6)
+        timed = {**untimed, 'poll_id': 'timed', 'published_time': '10:00'}
+        used = lambda as_of: [p['poll_id'] for p in FA.available([old, untimed, timed], as_of)]
+        self.assertEqual(used('2026-10-05'), ['old'])
+        self.assertEqual(used('2026-10-05T09:59'), ['old'])
+        self.assertEqual(used('2026-10-05T10:00'), ['old', 'timed'])
+        self.assertEqual(used('2026-10-06'), ['old', 'untimed', 'timed'])
+
     def test_role_flip_of_democratic_coordinate(self):
         p = poll('a', 'X', '2024-03-01', '2024-03-02', .4, .5)
         self.assertAlmostEqual(FA.dem_coordinate(p, 'support')[0], .4 / .9)

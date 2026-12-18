@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 from __future__ import annotations
 import json, math
-from datetime import date
 from pathlib import Path
-from frame_aggregator import available
+from frame_aggregator import available, d, information_cutoff
 
 ROOT = Path(__file__).resolve().parent
 GROUPS = ['dem', 'con', 'independent', 'residual_other_parties']
@@ -59,7 +58,7 @@ def period_shift(waves, wave_ids, as_of, half_life_days, tau_partisan, tau_indep
     num = den = 0.0
     detail = {}
     for wave in available([dict(waves[w], wave_id=w) for w in wave_ids], as_of):
-        age = (date.fromisoformat(as_of) - date.fromisoformat(wave['fieldwork_end'])).days
+        age = (d(as_of) - d(wave['fieldwork_end'])).days
         r = 0.5 ** (age / half_life_days)
         s = lv_shift(wave, tau_partisan, tau_independent, kappa)
         detail[wave['wave_id']] = {'shift_logit': s, 'recency_weight': r}
@@ -74,7 +73,7 @@ def forecast_shifts(cfg, waves, baseline, current, tau_partisan, tau_independent
     ta = cfg['turnout_adjustment']
     bs, bd = period_shift(waves, ta['baseline_waves'], cfg['frame_inputs']['baseline_as_of'],
                           baseline['config']['half_life_days'], tau_partisan, tau_independent, kappa)
-    cs, cd = period_shift(waves, ta['current_waves'], cfg['as_of'],
+    cs, cd = period_shift(waves, ta['current_waves'], information_cutoff(cfg),
                           current['config']['half_life_days'], tau_partisan, tau_independent, kappa)
     return bs, cs, {'baseline': bd, 'current': cd}
 

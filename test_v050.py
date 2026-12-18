@@ -34,6 +34,17 @@ class EngineTests(unittest.TestCase):
         cls.cfg = F.load_json('config/forecast_v050.json')
         cls.rep = V.build(cls.cfg, F.read_baseline(ROOT / 'data/baseline_2024.csv'), draws=400, seed=7)
 
+    def test_gallup_687_enters_every_current_input_only_after_release(self):
+        wording = self.cfg['frame_inputs']['aggregator']['wording_classes_main']
+        for as_of_time, included in (('14:00', True), ('09:59', False), (None, False)):
+            cfg = {**self.cfg, 'as_of': '2026-12-18', 'as_of_time': as_of_time}
+            agg, dev = F.current_frames(cfg, wording)
+            base, _ = F.baseline_frames(cfg)
+            _, _, detail = V.TO.main_shifts(cfg, base, agg)
+            self.assertEqual('gallup_687_frame_national' in [p['poll_id'] for p in agg['polls_used']], included)
+            self.assertEqual('gallup_687_frame_서울' in dev['서울']['polls'], included)
+            self.assertEqual('687' in detail['current'], included)
+
     def test_all_254_simulated(self):
         d = self.rep['districts_main']
         self.assertEqual(len(d), 254)

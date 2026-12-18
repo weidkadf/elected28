@@ -92,8 +92,7 @@ def archived_national(w):
     else:
         polls = [p for p in json.loads((ROOT / 'data/polls.json').read_text(encoding='utf-8'))['polls']
                  if p['poll_id'] == f'gallup_{w}_frame_national']
-    p = next(p for p in polls if p['scope'] == 'national')
-    return (round(p['shares']['정부지원'], 2), round(p['shares']['정부견제'], 2))
+    return next(p for p in polls if p['scope'] == 'national')
 
 
 def main():
@@ -104,7 +103,8 @@ def main():
         p = HP / pdf
         lines = text(p).splitlines()
         fr = frame_rows(lines, con)
-        want = archived_national(w)
+        national = archived_national(w)
+        want = (round(national['shares']['정부지원'], 2), round(national['shares']['정부견제'], 2))
         if 'total' not in fr or (round(fr['total']['support'], 2), round(fr['total']['check'], 2)) != want:
             fr['total'] = trend_total(lines, end, want)
         if (round(fr['total']['support'], 2), round(fr['total']['check'], 2)) != want:
@@ -121,6 +121,7 @@ def main():
         published_at = date.fromisoformat(pdf.removesuffix('.pdf').rsplit('_', 1)[1]).isoformat()
         res['waves'][w] = {'pdf': pdf, 'pdf_sha256': hashlib.sha256(p.read_bytes()).hexdigest(),
                            'fieldwork_end': end, 'published_at': published_at,
+                           **({'published_time': national['published_time']} if national.get('published_time') else {}),
                            'governing_party': governing, 'conservative_party_label': con,
                            'frame_by_party': fr, 'turnout_intention': turnout_rows(lines, con) or None}
     out = HP / 'frame_party_crosstabs.json'
