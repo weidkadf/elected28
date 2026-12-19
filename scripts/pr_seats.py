@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 import json, sys, math
 from datetime import date
+from functools import lru_cache
 from pathlib import Path
 import numpy as np
 ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT))
@@ -31,18 +32,22 @@ def main():
     grid = np.array(A['grid']); out = {'national_frame_change_logit': round(nat_change, 4), 'pr_rule': 'parallel, 46 seats, 3% threshold, largest remainder; Dem-bloc split 민주:조국 at 2024 ratio', 'scenarios': {}}
     d0 = PR2024['민주연합'] + PR2024['조국혁신당']; c0 = PR2024['국민의미래']; two = d0 + c0; z0 = math.log(d0 / c0); rj = PR2024['조국혁신당'] / d0
 
+    @lru_cache(maxsize=None)
+    def district_result(alpha):
+        sn = F.sigma_national(alpha, days, s)
+        return sn, sim.run(alpha, change, sn, s['region'], s['district'])
+
     def run(alphas, weights, rj=rj, ref=PR2024['개혁신당']):
-        acc = {k: [] for k in ('dem_d', 'con_d', 'oth_d', 'dem_pr', 'jk_pr', 'con_pr', 'ref_pr')}; ww = []; run.last_win = None
+        acc = {k: [] for k in ('dem_d', 'con_d', 'oth_d', 'dem_pr', 'jk_pr', 'con_pr', 'ref_pr')}; ww = []
         for a, wi in zip(alphas, weights):
-            sn = F.sigma_national(float(a), days, s); r = sim.run(float(a), change, sn, s['region'], s['district'])
-            run.last_win = r['dem_win_prob']
+            sn, r = district_result(float(a))
             p = 1 / (1 + np.exp(-(z0 + a * nat_change + sn * sim.zn)))
             sh = np.column_stack([two * p * (1 - rj), two * p * rj, two * (1 - p), np.full_like(p, ref)])
             al = alloc(sh)
             for k, v in zip(acc, (r['dem_seats'], r['con_seats'], r['other_seats'], al[:, 0], al[:, 1], al[:, 2], al[:, 3])): acc[k].append(v)
             ww.append(np.full(len(p), wi))
         X = {k: np.concatenate(v) for k, v in acc.items()}; w = np.concatenate(ww); w /= w.sum()
-        m = lambda v: round(float((v * w).sum()), 1)
+        m = lambda v: float(v.mean()) if len(alphas) == 1 else round(float((v * w).sum()), 10)
         def q(v, ps=(.1, .5, .9)):
             o = np.argsort(v); c = np.cumsum(w[o]); return [int(v[o][np.searchsorted(c, p)]) for p in ps]
         dem = X['dem_d'] + X['dem_pr']; bloc = dem + X['jk_pr']; con = X['con_d'] + X['con_pr']
@@ -60,7 +65,9 @@ def main():
     ag = [round(x, 2) for x in np.arange(0, 1.5001, 0.05)]
     out['by_alpha'] = {'alpha': ag, 'rows': [], 'district_ids': [d['district_id'] for d in sim.eligible], 'dem_win_prob': []}
     for a in ag:
-        out['by_alpha']['rows'].append(run([a], [1.0])); out['by_alpha']['dem_win_prob'].append([round(float(x), 3) for x in run.last_win])
+        out['by_alpha']['rows'].append(run([a], [1.0]))
+        _, result = district_result(a)
+        out['by_alpha']['dem_win_prob'].append(result['dem_win_prob'].tolist())
     J = json.loads((ROOT / 'outputs/jk_support.json').read_text(encoding='utf-8'))
     keys = ('total_300', 'pr', 'p10_p50_p90', 'p_majority_151')
     jk = {k: (rj if k == 'fixed_2024' else v['ratio'], v) for k, v in J['scenarios'].items()}

@@ -36,6 +36,25 @@ class JKSupportTests(unittest.TestCase):
         self.assertEqual(len(g), 9)
         self.assertEqual(g['fixed_2024|fixed_2024']['by_alpha'], [{k: r[k] for k in KEYS} for r in self.s['by_alpha']['rows']])
 
+    def test_seat_means_match_district_probabilities(self):
+        ba = self.s['by_alpha']
+        for i, row in enumerate(ba['rows']):
+            district = row['district']
+            wins = ba['dem_win_prob'][i]
+            self.assertEqual(len(wins), 254)
+            self.assertTrue(all(0 <= p <= 1 for p in wins))
+            self.assertAlmostEqual(sum(wins), district['민주'])
+            self.assertAlmostEqual(sum(district.values()), 254)
+            for grid in self.s['pr_sensitivity']['grid'].values():
+                scenario = grid['by_alpha'][i]
+                pr, total = scenario['pr'], scenario['total_300']
+                self.assertAlmostEqual(sum(pr.values()), 46)
+                for party in ('민주', '국민의힘'):
+                    self.assertAlmostEqual(district[party] + pr[party], total[party])
+                self.assertAlmostEqual(total['민주'] + pr['조국혁신당'], total['민주+조국혁신당'])
+                other = total['기타(지역구 제3후보+개혁신당 비례)']
+                self.assertAlmostEqual(total['민주+조국혁신당'] + total['국민의힘'] + other, 300)
+
     def test_split_moves_only_within_the_bloc(self):
         g = self.s['pr_sensitivity']['grid']; base = g['fixed_2024|fixed_2024']['posterior_all_three']
         for k in ('poll_swing', 'poll_direct'):

@@ -11,8 +11,12 @@ def main():
     ps = s300['pr_sensitivity']
     assert ps['grid']['fixed_2024|fixed_2024']['by_alpha'] == [{k: r[k] for k in ('total_300', 'pr', 'p10_p50_p90', 'p_majority_151')} for r in s300['by_alpha']['rows']]
     assert s300['by_alpha']['district_ids'] == [d['district_id'] for d in f['districts_main']]
-    curve = [{'a': p['alpha'], 'd': p['dem']['mean'], 'dl': p['dem']['p10_p50_p90'][0], 'dh': p['dem']['p10_p50_p90'][2],
-              'c': p['con']['mean'], 'cl': p['con']['p10_p50_p90'][0], 'ch': p['con']['p10_p50_p90'][2]} for p in f['scenarios']['main_composite_254']['curve']]
+    ba = s300['by_alpha']
+    curve = []
+    for alpha, row in zip(ba['alpha'], ba['rows'], strict=True):
+        district, bounds = row['district'], row['district_p10_p90']
+        curve.append({'a': alpha, 'd': district['민주'], 'dl': bounds['민주'][0], 'dh': bounds['민주'][1],
+                      'c': district['국민의힘'], 'cl': bounds['국민의힘'][0], 'ch': bounds['국민의힘'][1]})
     t = f['headline']['thresholds_by_scenario']
     first = lambda d: list(d.values())[0]
     comb = a['combined']
