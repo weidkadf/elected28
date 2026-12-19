@@ -71,7 +71,7 @@ input[type=range]{width:100%;padding:0;border:0;background:none;accent-color:var
 <div class="card">
 <div class="legend"><span><i class="sw" style="background:var(--dem)"></i>더불어민주당</span><span><i class="sw" style="background:var(--dem);opacity:.5"></i>조국혁신당</span><span><i class="sw" style="background:var(--mute)"></i>기타</span><span><i class="sw" style="background:var(--con)"></i>국민의힘</span></div>
 <div class="seatbar" id="bar" role="img"></div><div class="half"><span>과반 151</span></div>
-<p class="mute small">지역구 기대 의석은 각 지역구 승리 확률의 합입니다. 여기에 비례 46석을 배분한 결과를 더합니다. 민주+조국혁신당은 두 당의 소계입니다.</p>
+<p class="mute small">지역구 기대 의석은 승리 확률이 50% 미만인 경합지까지 포함해 전국 254곳의 승리 확률을 모두 더한 값입니다. 예를 들어 승리 확률이 40%인 곳도 0.4석으로 계산하므로 우세 지역구 수(50% 이상)와 다를 수 있습니다. 여기에 비례 46석을 배분한 결과를 더합니다. 민주+조국혁신당은 두 당의 소계입니다.</p>
 <div class="scroll"><table id="s300"></table></div>
 <div class="ctl" style="margin-top:14px"><span class="small" style="min-width:12em"><b>범민주 비례표 중 조국혁신당 몫</b></span><div class="seg" id="jk" role="group" aria-label="조국혁신당 비례 몫"></div></div>
 <div class="ctl"><span class="small" style="min-width:12em"><b>개혁신당 비례 득표율</b> <span class="mute">(3% 봉쇄)</span></span><div class="seg" id="ref" role="group" aria-label="개혁신당 비례 득표율"></div></div>
@@ -148,7 +148,9 @@ function drawDist(){const q=$('#q').value.trim(),rg=$('#reg').value;let R=D.dist
 const key=d=>sk=='w'?d.w[ai]:(d[sk]??-1);R.sort((a,b)=>{const x=key(a),y=key(b);return (x>y?1:x<y?-1:0)*sd});
 const h=(k,t)=>`<th class="s" data-k="${k}">${t}${sk==k?(sd>0?' ▲':' ▼'):''}</th>`;
 $('#dist').innerHTML=`<tr>${h('id','지역구')}${h('r','시도')}${h('b24','2024 총선')}${h('b25','2025 대선')}${h('b','출발점')}${h('w','민주 승리 확률')}</tr>`+R.map(d=>`<tr><td>${d.id}</td><td style="text-align:left">${d.r}</td><td>${d.b24==null?'–':(100*d.b24).toFixed(1)}</td><td>${d.b25==null?'–':(100*d.b25).toFixed(1)}</td><td>${(100*d.b).toFixed(1)}</td><td><span class="bar"><i style="width:${100*d.w[ai]}%"></i></span>${f2(100*d.w[ai])+"%"}</td></tr>`).join('');
-const exp=R.reduce((s,d)=>s+d.w[ai],0);$('#distNote').textContent=`${R.length}곳 표시 · 득표율은 민주당 양당 득표율(%) · α ${f2(BA.alpha[ai])}에서 표시된 지역구의 민주당 기대 의석 ${seats(exp)}석`}
+const wins=R.map(d=>d.w[ai]);
+const exp=wins.reduce((sum,p)=>sum+p,0),leading=wins.filter(p=>p>=0.5).length,closeCount=wins.filter(p=>p>=0.1&&p<0.5).length;
+$('#distNote').textContent=`${R.length}곳 표시 · α ${f2(BA.alpha[ai])} · 민주당 우세(승리 확률 50% 이상) ${leading}곳 · 경합(10% 이상 50% 미만) ${closeCount}곳 · 표시 지역 민주당 기대 의석 ${seats(exp)}석 · 득표율은 민주당 양당 득표율(%)`}
 
 function render(){const a=BA.alpha[ai],T=Object.assign({},BA.rows[ai],JK.grid[jkKey+'|'+refKey][ai]),t=T.total_300,pm=T.p_majority_151,pd=T.p_district_majority_128;
 $('#alv').textContent=f2(a);$('#al').value=a;$('#al').setAttribute('aria-valuetext',`α ${f2(a)}`);
