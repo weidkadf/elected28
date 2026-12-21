@@ -1,5 +1,5 @@
 {
- "last_reg_no": 17416,
+ "last_reg_no": 17418,
  "since": "2026-09-01",
  "polls": {
   "17354": {
@@ -4101,6 +4101,30 @@
    "published_at": "2026-12-20 14:00",
    "sample_size": 1000,
    "response_rate_pct": 3.8
+  },
+  "17418": {
+   "ntt": 19684,
+   "reg_no": 17418,
+   "pollster": "(주)여론조사꽃",
+   "sponsor": "(주)여론조사꽃",
+   "mode": "무선 ARS",
+   "frame": "무선전화번호 RDD",
+   "title": "전국 정기(정례)조사 정당지지도",
+   "registered": "2026-12-19",
+   "area": "전국",
+   "status": "excluded_pollster"
+  },
+  "17417": {
+   "ntt": 19683,
+   "reg_no": 17417,
+   "pollster": "(주)여론조사꽃",
+   "sponsor": "(주)여론조사꽃",
+   "mode": "무선전화면접",
+   "frame": "무선전화번호 휴대전화 가상번호",
+   "title": "전국 정기(정례)조사 정당지지도",
+   "registered": "2026-12-19",
+   "area": "전국",
+   "status": "excluded_pollster"
   }
  }
 }
