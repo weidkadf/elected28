@@ -2,9 +2,9 @@
  "source": {
   "file": "data/nesdc/nesdc_major_data_national.xlsx",
   "board": "https://www.nesdc.go.kr/portal/bbs/B0000025/list.do?menuNo=200500",
-  "n_rows": 1626,
+  "n_rows": 1637,
   "first_fieldwork_end": "2023-10-30",
-  "last_fieldwork_end": "2026-12-12",
+  "last_fieldwork_end": "2026-12-19",
   "excluded_pollsters": "여론조사꽃"
  },
  "definition": "ratio = 조국혁신당 / (더불어민주당 + 조국혁신당) in national party support; pooled in logit, within pollster then quality-weighted",
@@ -43,26 +43,26 @@
  },
  "current": {
   "window": [
-   "2026-11-14",
-   "2026-12-12"
+   "2026-11-21",
+   "2026-12-19"
   ],
   "all": {
-   "ratio": 0.1525,
-   "logit": -1.7153,
-   "n_polls": 27,
-   "n_pollsters": 13,
-   "jk_mean_pct": 5.97
+   "ratio": 0.1542,
+   "logit": -1.7022,
+   "n_polls": 29,
+   "n_pollsters": 14,
+   "jk_mean_pct": 5.71
   },
   "ARS": {
-   "ratio": 0.1615,
-   "logit": -1.6471,
-   "n_polls": 21,
-   "n_pollsters": 10,
-   "jk_mean_pct": 6.68
+   "ratio": 0.1613,
+   "logit": -1.6486,
+   "n_polls": 22,
+   "n_pollsters": 11,
+   "jk_mean_pct": 6.35
   },
   "CATI": {
-   "ratio": 0.0836,
-   "logit": -2.394,
+   "ratio": 0.0844,
+   "logit": -2.3842,
    "n_polls": 6,
    "n_pollsters": 3,
    "jk_mean_pct": 3.5
@@ -70,10 +70,10 @@
  },
  "list_vote_uplift_logit": 1.0141,
  "swing_logit_by_mode": {
-  "ARS": -0.6391,
-  "CATI": -1.023
+  "ARS": -0.6406,
+  "CATI": -1.0132
  },
- "swing_logit": -0.7354,
+ "swing_logit": -0.7341,
  "scenarios": {
   "fixed_2024": {
    "ratio": 0.4761,
@@ -81,14 +81,14 @@
    "basis": "NEC 2024 list vote"
   },
   "poll_swing": {
-   "ratio": 0.3034,
+   "ratio": 0.3037,
    "label": "여론 변화 반영",
    "basis": "2024 list ratio moved by the within-mode change in poll ratio, pre-2024 window -> current window",
-   "ratio_ARS_only": 0.3241,
-   "ratio_CATI_only": 0.2462
+   "ratio_ARS_only": 0.3238,
+   "ratio_CATI_only": 0.248
   },
   "poll_direct": {
-   "ratio": 0.1525,
+   "ratio": 0.1542,
    "label": "현재 지지율 그대로",
    "basis": "current pooled poll ratio; no list-vote uplift (2024 polls understated 조국혁신당 list vote)"
   }
@@ -137,11 +137,11 @@
    "jk_mean_pct": 6.22
   },
   "2026-12": {
-   "ratio": 0.1476,
-   "logit": -1.7532,
-   "n_polls": 10,
-   "n_pollsters": 7,
-   "jk_mean_pct": 5.78
+   "ratio": 0.1493,
+   "logit": -1.7404,
+   "n_polls": 19,
+   "n_pollsters": 12,
+   "jk_mean_pct": 5.6
   }
  },
  "reform": {
@@ -172,45 +172,45 @@
   },
   "current": {
    "all": {
-    "ratio": 0.0273,
-    "logit": -3.5739,
-    "n_polls": 27,
-    "n_pollsters": 13,
-    "ref_mean_pct": 2.21
+    "ratio": 0.027,
+    "logit": -3.5832,
+    "n_polls": 29,
+    "n_pollsters": 14,
+    "ref_mean_pct": 2.22
    },
    "ARS": {
-    "ratio": 0.0271,
-    "logit": -3.5808,
-    "n_polls": 21,
-    "n_pollsters": 10,
-    "ref_mean_pct": 2.27
+    "ratio": 0.0268,
+    "logit": -3.5905,
+    "n_polls": 22,
+    "n_pollsters": 11,
+    "ref_mean_pct": 2.26
    },
    "CATI": {
-    "ratio": 0.0292,
-    "logit": -3.5056,
+    "ratio": 0.0291,
+    "logit": -3.507,
     "n_polls": 6,
     "n_pollsters": 3,
     "ref_mean_pct": 2.0
    }
   },
   "swing_logit_by_mode": {
-   "ARS": -0.1012,
-   "CATI": 0.1187
+   "ARS": -0.1109,
+   "CATI": 0.1173
   },
-  "swing_logit": -0.046,
+  "swing_logit": -0.0536,
   "scenarios": {
    "fixed_2024": {
     "share_pct": 3.61,
     "label": "2024 득표 고정"
    },
    "poll_swing": {
-    "share_pct": 3.45,
+    "share_pct": 3.43,
     "label": "여론 변화 반영",
-    "share_pct_ARS_only": 3.27,
-    "share_pct_CATI_only": 4.05
+    "share_pct_ARS_only": 3.24,
+    "share_pct_CATI_only": 4.04
    },
    "poll_direct": {
-    "share_pct": 2.73,
+    "share_pct": 2.7,
     "label": "현재 지지율 그대로"
    }
   },
@@ -258,11 +258,11 @@
     "ref_mean_pct": 2.23
    },
    "2026-12": {
-    "ratio": 0.0261,
-    "logit": -3.618,
-    "n_polls": 10,
-    "n_pollsters": 7,
-    "ref_mean_pct": 2.17
+    "ratio": 0.0276,
+    "logit": -3.5611,
+    "n_polls": 19,
+    "n_pollsters": 12,
+    "ref_mean_pct": 2.26
    }
   }
  }
