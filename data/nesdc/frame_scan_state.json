@@ -1,5 +1,5 @@
 {
- "last_reg_no": 17429,
+ "last_reg_no": 17431,
  "since": "2026-09-01",
  "polls": {
   "17354": {
@@ -4251,6 +4251,40 @@
    "published_at": "2026-12-29 08:00",
    "sample_size": 1003,
    "response_rate_pct": 4.8
+  },
+  "17431": {
+   "ntt": 19697,
+   "reg_no": 17431,
+   "pollster": "조원씨앤아이",
+   "sponsor": "스트레이트뉴스",
+   "mode": "무선 ARS",
+   "frame": "무선전화번호 RDD",
+   "title": "전국 정기(정례)조사 정당지지도 대통령선거",
+   "registered": "2026-12-29",
+   "area": "전국",
+   "status": "no_target_question",
+   "fieldwork_start": "2026-12-26",
+   "fieldwork_end": "2026-12-28",
+   "published_at": "2026-12-30 05:00",
+   "sample_size": 2001,
+   "response_rate_pct": 5.2
+  },
+  "17430": {
+   "ntt": 19696,
+   "reg_no": 17430,
+   "pollster": "한길리서치",
+   "sponsor": "KNA25",
+   "mode": "무선 ARS",
+   "frame": "무선전화번호 RDD",
+   "title": "전국 정당지지도 정기(정례)조사",
+   "registered": "2026-12-29",
+   "area": "전국",
+   "status": "no_target_question",
+   "fieldwork_start": "2026-12-27",
+   "fieldwork_end": "2026-12-28",
+   "published_at": "2026-12-30 05:00",
+   "sample_size": 1002,
+   "response_rate_pct": 4.0
   }
  }
 }
