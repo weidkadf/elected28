@@ -2,6 +2,34 @@
  "note": "검토 전 후보 목록이다. 계산 입력이 아니며 data/frame_polls_multi.json 등록은 원문 확인 후 수동으로 한다.",
  "candidates": [
   {
+   "reg_no": 17433,
+   "pollster": "(주)리얼미터",
+   "sponsor": "뉴스핌",
+   "mode": "무선 ARS",
+   "fieldwork_start": "2026-12-28",
+   "fieldwork_end": "2026-12-29",
+   "published_at": "2026-12-31 04:00",
+   "registered": "2026-12-30",
+   "sample_size": 1009,
+   "response_rate_pct": 3.6,
+   "status": "awaiting_results",
+   "question": "문1. 귀하께서는 2028년 제23대 국회의원 선거에서 다음 두 의견",
+   "options": [
+    "안정적인 국정운영을 위해 더불어민주당 후보에게 힘을 실",
+    "정부를 견제하기 위해 국민의힘 등 야당 후보에게 힘을 실",
+    "잘 모르겠다 ◈ 대법원장 탄핵 찬반 ◈"
+   ],
+   "option_roles": [
+    "support",
+    "check",
+    "other"
+   ],
+   "result_file": null,
+   "table": null,
+   "nesdc_url": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=19702&menuNo=200467",
+   "registered_in": null
+  },
+  {
    "reg_no": 17414,
    "pollster": "한국갤럽조사연구소",
    "sponsor": "한국갤럽 자체 조사",

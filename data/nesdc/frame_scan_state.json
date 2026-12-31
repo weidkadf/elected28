@@ -1,5 +1,5 @@
 {
- "last_reg_no": 17431,
+ "last_reg_no": 17437,
  "since": "2026-09-01",
  "polls": {
   "17354": {
@@ -4285,6 +4285,82 @@
    "published_at": "2026-12-30 05:00",
    "sample_size": 1002,
    "response_rate_pct": 4.0
+  },
+  "17437": {
+   "ntt": 19707,
+   "reg_no": 17437,
+   "pollster": "리서치웰",
+   "sponsor": "뉴데일리",
+   "mode": "무선 ARS",
+   "frame": "무선전화번호 RDD",
+   "title": "전국 정기(정례)조사 국회의원선거 대통령선거",
+   "registered": "2026-12-31",
+   "area": "전국",
+   "status": "awaiting_results",
+   "fieldwork_start": "2026-12-29",
+   "fieldwork_end": "2026-12-30",
+   "published_at": "2026-12-31 14:00",
+   "sample_size": 1000,
+   "response_rate_pct": 4.3,
+   "vote": {
+    "question": "Q1. 선생님께서는 2028년 총선에서 다음 중 어느 정당 후보에게 투표하실 생각입니까?",
+    "options": [
+     "개혁신당",
+     "국민의힘",
+     "더불어민주당",
+     "조국혁신당",
+     "진보당",
+     "기타 정당",
+     "없다",
+     "잘 모르겠다"
+    ],
+    "kind": "unspecified"
+   }
+  },
+  "17434": {
+   "ntt": 19704,
+   "reg_no": 17434,
+   "pollster": "(주)코리아정보리서치",
+   "sponsor": "천지일보",
+   "mode": "무선 ARS",
+   "frame": "무선전화번호 RDD",
+   "title": "전국 정기(정례)조사 대통령선거 정당지지도 국정현안 등",
+   "registered": "2026-12-30",
+   "area": "전국",
+   "status": "no_target_question",
+   "fieldwork_start": "2026-12-28",
+   "fieldwork_end": "2026-12-29",
+   "published_at": "2026-12-31 01:00",
+   "sample_size": 1003,
+   "response_rate_pct": 5.0
+  },
+  "17433": {
+   "ntt": 19702,
+   "reg_no": 17433,
+   "pollster": "(주)리얼미터",
+   "sponsor": "뉴스핌",
+   "mode": "무선 ARS",
+   "frame": "무선전화번호 RDD",
+   "title": "전국 정기(정례)조사 국회의원선거 정당지지도",
+   "registered": "2026-12-30",
+   "area": "전국",
+   "status": "awaiting_results",
+   "fieldwork_start": "2026-12-28",
+   "fieldwork_end": "2026-12-29",
+   "published_at": "2026-12-31 04:00",
+   "sample_size": 1009,
+   "response_rate_pct": 3.6,
+   "question": "문1. 귀하께서는 2028년 제23대 국회의원 선거에서 다음 두 의견",
+   "options": [
+    "안정적인 국정운영을 위해 더불어민주당 후보에게 힘을 실",
+    "정부를 견제하기 위해 국민의힘 등 야당 후보에게 힘을 실",
+    "잘 모르겠다 ◈ 대법원장 탄핵 찬반 ◈"
+   ],
+   "option_roles": [
+    "support",
+    "check",
+    "other"
+   ]
   }
  }
 }
